@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Behind the Box | BOX O ROX</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo.webp">
+</head>
+
+<body class="inner-page" id="top">
+
+<header>
+    <button id="menuToggle"
+        aria-controls="navigation"
+        aria-expanded="false"
+        aria-label="Open navigation">☰</button>
+
+    <a class="brand" href="index.html">
+        BOX<span> · O · </span>ROX
+    </a>
+</header>
+
+<div id="menuBackdrop" hidden></div>
+
+<aside id="sidebar" aria-label="Site menu" inert>
+    <p class="eyebrow">THE ROCK BOX</p>
+
+    <nav id="navigation">
+        <a href="index.html">Home</a>
+        <a href="band.html">The Band</a>
+        <a href="music.html">Music</a>
+        <a href="pebbles.html">PEBBLES!</a>
+        <a href="gallery.html" class="active"
+           aria-current="page">Behind the Box</a>
+        <a href="events.html">Events</a>
+        <a href="news.html">News</a>
+        <a href="shop.html">Rock Shop</a>
+    </nav>
+</aside>
+
+<main>
+
+    <section class="section gallery-hero">
+        <p class="eyebrow">THE OTHER SIDE OF ROCK</p>
+        <h1 class="section-title">BEHIND THE BOX</h1>
+        <p class="intro">
+            Rehearsals. Recordings. Memories.
+            Everything that happens behind the music.
+        </p>
+    </section>
+
+    <section class="section" id="gallery">
+
+        <div class="gallery-filters">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="image">Photos</button>
+            <button class="filter" data-filter="video">Videos</button>
+            <button class="filter" data-filter="rehearsal">Rehearsals</button>
+            <button class="filter" data-filter="recording">Recordings</button>
+            <button class="filter" data-filter="other">Other</button>
+        </div>
+
+        <div id="galleryGrid"></div>
+
+        <p id="galleryEmpty">
+            Nothing in the box yet!
+            Check back for photos and videos.
+        </p>
+
+    </section>
+
+    <section class="section alternate">
+
+        <p class="eyebrow">PRIVATE PREVIEW</p>
+        <h2>TEST YOUR MEDIA</h2>
+
+        <label for="mediaCategory">Category:</label>
+
+        <select id="mediaCategory">
+            <option value="rehearsal">Rehearsals</option>
+            <option value="recording">Recordings</option>
+            <option value="other">Other</option>
+        </select>
+
+        <p>
+            <label class="button local-upload">
+                Load Photos or Videos
+                <input type="file" id="mediaUpload"
+                    accept="image/*,video/*" multiple hidden>
+            </label>
+        </p>
+
+        <p class="local-note">
+            Preview files stay on your device.
+            They are not uploaded or published.
+        </p>
+
+    </section>
+
+</main>
+
+<dialog id="mediaViewer">
+    <button id="closeViewer" aria-label="Close viewer">✕</button>
+    <div id="viewerContent"></div>
+    <h3 id="viewerTitle"></h3>
+</dialog>
+
+<footer>
+    <h2>BOX · O · ROX</h2>
+    <p>Two musicians. One box.</p>
+    <p>© <span id="year">2026</span> BOX O ROX</p>
+    <a href="#top">Back to top ↑</a>
+</footer>
+
+<button id="backToTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>

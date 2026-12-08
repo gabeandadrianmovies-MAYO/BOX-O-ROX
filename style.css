@@ -1,0 +1,791 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Oswald:wght@400;500;600;700&family=Racing+Sans+One&family=Work+Sans:wght@400;500;600;700&display=swap');:root{--black:#101010;--panel:#1c1c1c;--cardboard:#c6a478;--red:#b51f29;--white:#f5f3ef;--muted:#aaa}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--black);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}button{font:inherit;cursor:pointer}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid var(--cardboard);outline-offset:5px}header{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:20px 6%;background:rgba(16,16,16,.96);border-bottom:1px solid #44392d;backdrop-filter:blur(15px)}.brand{font-size:24px;font-weight:900;letter-spacing:2px}.brand span,.hero h1 span{color:var(--cardboard)}nav{display:flex;gap:24px}nav a{font-size:13px;font-weight:bold;text-transform:uppercase;transition:color .2s}nav a:hover,nav a.active{color:var(--cardboard)}#menuToggle{display:none;background:none;border:none;color:white;font-size:26px}.hero{position:relative;min-height:90vh;display:grid;place-items:center;text-align:center;padding:65px 20px;overflow:hidden;background:radial-gradient(ellipse at 10% 40%,#61101966,transparent 55%),radial-gradient(ellipse at 90% 80%,#77502d44,transparent 50%),#101010}.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0px,transparent 3px,#ffffff03 4px);pointer-events:none}.hero-content{position:relative;max-width:1000px;animation:entrance .9s ease-out}.hero-logo{display:block;width:min(350px,80vw);max-height:280px;object-fit:contain;margin:20px auto;filter:drop-shadow(0 0 30px #a51e2344)}.eyebrow{color:var(--cardboard);font-size:12px;font-weight:bold;letter-spacing:4px}.hero h1{font-family:Impact,"Arial Black",sans-serif;font-size:clamp(65px,12vw,150px);letter-spacing:5px;line-height:1;margin:15px 0}.hero h2{font-size:clamp(18px,3vw,30px);letter-spacing:3px;margin:15px 0}.subtitle{color:var(--muted);font-size:18px}.buttons{display:flex;justify-content:center;flex-wrap:wrap;gap:15px;margin-top:30px}.button{display:inline-block;background:var(--red);color:white;border:1px solid var(--red);padding:14px 24px;text-transform:uppercase;font-size:13px;font-weight:bold;letter-spacing:1px;transition:.2s}.button:hover{background:#d32935;transform:translateY(-3px)}.button.secondary{background:transparent;border-color:var(--cardboard);color:var(--cardboard)}.button.secondary:hover{background:var(--cardboard);color:var(--black)}.section{padding:85px max(6%,calc((100% - 1150px)/2));text-align:center;border-top:1px solid #302a23}.alternate{background:#171513}.section-title{font-family:Impact,"Arial Black",sans-serif;font-size:clamp(40px,7vw,65px);letter-spacing:3px;margin:0 0 35px}.intro{max-width:700px;margin:0 auto 35px;color:var(--muted)}.card-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}.card{background:var(--panel);border:1px solid #44392d;padding:35px 25px;transition:.25s}.card:hover{border-color:var(--cardboard);transform:translateY(-4px)}.card h3{font-size:25px;margin:10px 0}.card p,.album-info p,.music-placeholder p{color:var(--muted)}.card .role{color:var(--cardboard);font-size:12px;letter-spacing:3px;font-weight:bold}.member-icon{font-size:55px}.album{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:50px;align-items:center;text-align:left}.album-art{aspect-ratio:1;background:radial-gradient(circle at 50% 60%,#784d30,transparent 70%),#201b16;border:8px solid #352a20;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:12px 15px 0 #080808}.album-art p{color:var(--cardboard);letter-spacing:4px;font-weight:bold}.rocks{font-size:clamp(65px,10vw,120px)}.album-art h3,.album-info h3{font-family:Impact,"Arial Black",sans-serif;font-size:clamp(35px,6vw,65px);margin:0;letter-spacing:2px}.album-art small{letter-spacing:3px;color:var(--cardboard)}.album-info h3{margin:10px 0}.status{display:inline-block;border:1px solid var(--cardboard);color:var(--cardboard);padding:5px 12px;font-size:11px;letter-spacing:2px}#albumDetails{margin-top:20px;border-left:3px solid var(--red);padding:10px 20px;background:#202020}.music-placeholder{margin-top:55px;padding:30px;border:1px dashed #65533d}footer{padding:50px 20px;background:#080808;text-align:center;border-top:3px solid var(--red)}footer h2{color:var(--cardboard);letter-spacing:5px}footer p{color:var(--muted);font-size:13px}footer a{color:var(--cardboard)}#backToTop{position:fixed;bottom:25px;right:25px;z-index:90;width:45px;height:45px;background:var(--red);color:white;border:none;font-size:22px;opacity:0;visibility:hidden;transition:.25s}#backToTop.visible{opacity:1;visibility:visible}@keyframes entrance{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}.js .reveal{opacity:0;transform:translateY(25px);transition:opacity .65s,transform .65s}.js .reveal.visible{opacity:1;transform:translateY(0)}@media(max-width:800px){#menuToggle{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;padding:25px;background:#171717;flex-direction:column;text-align:center;border-bottom:2px solid var(--red)}nav.open{display:flex}.card-grid,.album{grid-template-columns:1fr}.album{text-align:center}.album-art{width:min(100%,400px);margin:auto}.section{padding:60px 6%}.hero h1{letter-spacing:1px;font-size:clamp(45px,12vw,100px)}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
+
+body{min-height:100vh;display:flex;flex-direction:column}main{flex:1}header{justify-content:flex-start;gap:22px;padding:14px 6%}#menuToggle{display:block;min-width:44px;min-height:44px;position:relative}#sidebar{position:fixed;z-index:99;top:73px;bottom:0;left:0;width:min(320px,85vw);padding:28px;background:#201c18;border-right:1px solid #65533d;transform:translateX(-101%);visibility:hidden;transition:transform .25s,visibility .25s;overflow:auto}#sidebar.open{transform:translateX(0);visibility:visible}#sidebar nav{display:flex;position:static;flex-direction:column;gap:8px;padding:0;background:none;border:0;text-align:left}#sidebar nav a{padding:15px;border-left:3px solid transparent}#sidebar nav a.active,#sidebar nav a:hover{background:#30271f;border-color:var(--red)}#menuBackdrop{position:fixed;inset:73px 0 0;background:#0009;z-index:98}body.menu-open{overflow:hidden}.inner-page .section{min-height:55vh}.brand{font-size:clamp(17px,5vw,24px)}
+/* BUILD 001C — THE JUKEBOX */
+
+.jukebox {
+    max-width: 750px;
+    margin: 60px auto 0;
+    padding: 35px 25px;
+    background: #171717;
+    border: 1px solid #65533d;
+    box-shadow: 0 15px 40px #0008;
+    text-align: center;
+}
+
+.jukebox h2 {
+    font-family: Impact, "Arial Black", sans-serif;
+    font-size: 42px;
+    letter-spacing: 3px;
+}
+
+.record {
+    width: 210px;
+    height: 210px;
+    margin: 30px auto;
+    border-radius: 50%;
+    background: repeating-radial-gradient(
+        circle,
+        #101010 0px,
+        #101010 3px,
+        #303030 4px,
+        #101010 6px
+    );
+    border: 2px solid #444;
+    display: grid;
+    place-items: center;
+    animation: spinRecord 4s linear infinite;
+    animation-play-state: paused;
+}
+
+.record.playing {
+    animation-play-state: running;
+}
+
+.record-label {
+    width: 75px;
+    height: 75px;
+    background: #b51f29;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: white;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+@keyframes spinRecord {
+    to { transform: rotate(360deg); }
+}
+
+#trackName {
+    font-size: 26px;
+    margin-bottom: 0;
+}
+
+#trackArtist,
+#playerStatus,
+.local-note {
+    color: #aaa;
+}
+
+.jukebox input[type="range"] {
+    accent-color: #c6a478;
+    cursor: pointer;
+}
+
+#seekBar {
+    width: 100%;
+}
+
+.track-time {
+    display: flex;
+    justify-content: space-between;
+    color: #aaa;
+    font-size: 13px;
+}
+
+.player-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.player-controls button {
+    width: 50px;
+    height: 50px;
+    background: #292929;
+    border: 1px solid #65533d;
+    border-radius: 50%;
+    color: white;
+    font-size: 22px;
+}
+
+.player-controls button:hover {
+    background: #65533d;
+}
+
+#playTrack {
+    width: 70px;
+    height: 70px;
+    background: #b51f29;
+    font-size: 28px;
+}
+
+.volume-control {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+#playlist {
+    margin: 20px 0;
+}
+
+.playlist-track {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin: 6px 0;
+    background: #222;
+    color: white;
+    border: 1px solid #444;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.playlist-track:hover,
+.playlist-track.selected {
+    border-color: #c6a478;
+    color: #c6a478;
+    background: #302820;
+}
+
+.local-upload {
+    cursor: pointer;
+}
+
+.local-upload:focus-within {
+    outline: 3px solid #c6a478;
+}
+
+.local-note {
+    font-size: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .record {
+        animation: none;
+    }
+}
+
+/* BUILD 001D — PEBBLES! */
+
+.pebbles-hero {
+    background:
+        radial-gradient(
+            ellipse at 15% 50%,
+            #65141e66,
+            transparent 60%
+        ),
+        #101010;
+}
+
+.pebbles-art {
+    background:
+        radial-gradient(
+            circle at center,
+            #80583b,
+            transparent 75%
+        ),
+        #211811;
+    border: 8px solid #483320;
+}
+
+.pebbles-art .rocks {
+    font-size: clamp(30px, 5vw, 75px);
+}
+
+.pebbles-hero h1 {
+    font-family: Impact, "Arial Black", sans-serif;
+    font-size: clamp(45px, 8vw, 100px);
+    letter-spacing: 3px;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.pebbles-hero .button {
+    margin: 8px 4px;
+}
+
+.album-facts {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.album-facts div {
+    background: #202020;
+    border: 1px solid #65533d;
+    padding: 25px 15px;
+}
+
+.album-facts small {
+    display: block;
+    color: #c6a478;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.album-facts strong {
+    font-size: 20px;
+}
+
+.album-tracklist {
+    max-width: 900px;
+    margin: auto;
+    border: 1px solid #44392d;
+}
+
+.album-track {
+    display: grid;
+    grid-template-columns: 45px 1fr 60px;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    text-align: left;
+    background: #1c1c1c;
+    border-bottom: 1px solid #44392d;
+}
+
+.album-track:last-child {
+    border-bottom: none;
+}
+
+.album-track span {
+    color: #c6a478;
+}
+
+.album-note {
+    color: #aaa;
+    font-size: 13px;
+}
+
+#jukebox {
+    scroll-margin-top: 100px;
+}
+
+@media (max-width: 800px) {
+    .album-facts {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .album-track {
+        grid-template-columns: 20px 1fr 45px;
+        gap: 8px;
+        padding: 15px;
+    }
+}
+
+/* BUILD 001E — BEHIND THE BOX */
+
+.gallery-hero {
+    background:
+        radial-gradient(
+            ellipse at center,
+            #65141e66,
+            transparent 70%
+        ),
+        #101010;
+}
+
+.gallery-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 35px;
+}
+
+.filter {
+    background: #222;
+    color: #eee;
+    border: 1px solid #65533d;
+    padding: 10px 18px;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.filter:hover {
+    border-color: #c6a478;
+}
+
+.filter.active {
+    background: #b51f29;
+    border-color: #b51f29;
+    color: white;
+}
+
+#galleryGrid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(240px, 1fr)
+    );
+    gap: 20px;
+}
+
+.gallery-item {
+    padding: 0;
+    background: #1c1c1c;
+    border: 1px solid #44392d;
+    color: white;
+    overflow: hidden;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.gallery-item:hover {
+    border-color: #c6a478;
+    transform: translateY(-4px);
+}
+
+.gallery-item img,
+.gallery-item video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    background: #080808;
+    pointer-events: none;
+}
+
+.gallery-description {
+    padding: 15px;
+}
+
+.gallery-description strong {
+    display: block;
+    overflow-wrap: anywhere;
+}
+
+.gallery-description small {
+    color: #c6a478;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+#galleryEmpty {
+    padding: 50px 20px;
+    border: 1px dashed #65533d;
+    color: #aaa;
+}
+
+#mediaCategory {
+    background: #222;
+    color: white;
+    border: 1px solid #65533d;
+    padding: 10px;
+    margin: 10px;
+    font: inherit;
+}
+
+/* FULLSCREEN MEDIA VIEWER */
+
+#mediaViewer {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 60px 20px 20px;
+    background: #080808;
+    color: white;
+    border: none;
+    text-align: center;
+}
+
+#mediaViewer::backdrop {
+    background: #000e;
+}
+
+#closeViewer {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: #b51f29;
+    color: white;
+    border: none;
+    width: 45px;
+    height: 45px;
+    font-size: 24px;
+}
+
+#viewerContent img,
+#viewerContent video {
+    display: block;
+    max-width: 100%;
+    max-height: 75vh;
+    margin: auto;
+    object-fit: contain;
+}
+
+#viewerTitle {
+    color: #c6a478;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    #galleryGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-filters {
+        gap: 6px;
+    }
+
+    .filter {
+        padding: 8px 12px;
+    }
+}
+
+/* BUILD 001F — OFFICIAL BRANDING */
+
+:root {
+    --rox-black: #101010;
+    --rox-red: #b51f29;
+    --rox-cardboard: #c6a478;
+    --rox-white: #f5f3ef;
+}
+
+::selection {
+    background: var(--rox-red);
+    color: white;
+}
+
+/* Premium header */
+
+header {
+    background: #101010f5;
+    border-bottom: 2px solid var(--rox-cardboard);
+    box-shadow: 0 5px 25px #0008;
+}
+
+.brand {
+    letter-spacing: 4px;
+    font-weight: 900;
+}
+
+/* Premium sidebar */
+
+#sidebar {
+    background:
+        repeating-linear-gradient(
+            90deg,
+            transparent 0px,
+            transparent 5px,
+            #ffffff03 6px
+        ),
+        #1c1814;
+
+    border-right: 2px solid var(--rox-cardboard);
+}
+
+#navigation a {
+    transition: background 0.2s, color 0.2s;
+}
+
+#navigation a:hover {
+    background: #c6a47822;
+    color: var(--rox-cardboard);
+}
+
+#navigation a.active {
+    border-left: 4px solid var(--rox-red);
+}
+
+/* Cinematic homepage */
+
+.hero {
+    min-height: 90vh;
+
+    background:
+        radial-gradient(
+            ellipse at 15% 20%,
+            #8b142344,
+            transparent 50%
+        ),
+        radial-gradient(
+            ellipse at 85% 80%,
+            #a8794233,
+            transparent 50%
+        ),
+        repeating-linear-gradient(
+            0deg,
+            transparent 0px,
+            transparent 4px,
+            #ffffff03 5px
+        ),
+        #101010;
+}
+
+.hero-logo {
+    filter:
+        drop-shadow(0 0 20px #b51f2933)
+        drop-shadow(0 15px 20px #0008);
+}
+
+.hero h1 {
+    text-shadow: 5px 5px 0 #0008;
+    letter-spacing: clamp(2px, 1vw, 12px);
+}
+
+.hero h2 {
+    color: var(--rox-cardboard);
+}
+
+/* Section branding */
+
+.section-title {
+    letter-spacing: 4px;
+    text-shadow: 3px 3px 0 #0006;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    background: var(--rox-red);
+    margin: 15px auto 0;
+}
+
+/* Premium cards */
+
+.card {
+    background:
+        linear-gradient(
+            145deg,
+            #24211e,
+            #161616
+        );
+
+    border-top: 3px solid var(--rox-cardboard);
+    box-shadow: 0 10px 25px #0004;
+}
+
+/* Branded buttons */
+
+.button {
+    font-weight: 900;
+    letter-spacing: 2px;
+    box-shadow: 4px 4px 0 #0006;
+}
+
+.button:hover {
+    box-shadow: 5px 7px 0 #0008;
+}
+
+/* Cardboard album texture */
+
+.album-art {
+    position: relative;
+    overflow: hidden;
+
+    background:
+        repeating-linear-gradient(
+            90deg,
+            transparent 0px,
+            transparent 6px,
+            #00000012 7px
+        ),
+        radial-gradient(
+            circle at center,
+            #96734f,
+            #302218
+        );
+
+    border: 6px solid #503923;
+}
+
+.album-art h3 {
+    color: var(--rox-white);
+    text-shadow: 4px 4px 0 #0008;
+}
+
+/* Footer */
+
+footer {
+    background: #080808;
+    border-top: 3px solid var(--rox-red);
+}
+
+/* Brand stamp */
+
+.brand-stamp {
+    display: inline-block;
+    border: 2px solid var(--rox-cardboard);
+    color: var(--rox-cardboard);
+    padding: 8px 18px;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    transform: rotate(-3deg);
+    margin: 15px auto;
+}
+
+@media (max-width: 600px) {
+    .brand {
+        letter-spacing: 2px;
+    }
+
+    .section-title {
+        letter-spacing: 2px;
+    }
+}
+/* OFFICIAL PEBBLES! ALBUM COVER */
+
+.album-art {
+    background: #000 url("pebbles.png") center / contain no-repeat;
+    border: 2px solid #c6a478;
+    aspect-ratio: 1 / 1;
+}
+
+.album-art > * {
+    display: none;
+}
+/* BOX O ROX — OFFICIAL TYPOGRAPHY */
+
+:root {
+    --brand-font: "Racing Sans One", sans-serif;
+}
+
+h1, h2, h3,
+.brand,
+.brand-stamp,
+.section-title,
+.album-info h1,
+.album-info h3,
+.album-art h3,
+.jukebox h2 {
+    font-family: var(--brand-font);
+    font-weight: 400;
+}
+
+/* BOX O ROX — OFFICIAL BRAND STANDARD */
+
+:root {
+    /* Official typography */
+    --font-primary: "Racing Sans One", sans-serif;
+    --font-secondary: "Oswald", sans-serif;
+    --font-body: "Work Sans", sans-serif;
+    --font-promotional: "Archivo Black", sans-serif;
+
+    /* Official colors */
+    --rox-black: #101010;
+    --rox-cardboard: #c6a478;
+    --rox-red: #b51f29;
+    --rox-white: #f5f3ef;
+}
+
+/* Body typography */
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--rox-black);
+    color: var(--rox-white);
+}
+
+/* Primary typography */
+
+h1,
+.brand,
+.section-title,
+.hero h1,
+.album-info h1,
+.album-art h3 {
+    font-family: var(--font-primary);
+    font-weight: 400;
+}
+
+/* Secondary typography */
+
+h2,
+h3,
+nav a,
+.eyebrow,
+.status,
+.brand-stamp,
+.filter,
+.role,
+.album-facts small {
+    font-family: var(--font-secondary);
+    font-weight: 600;
+}
+
+/* Promotional typography */
+
+.button,
+.hero h2,
+.jukebox h2,
+.promotional {
+    font-family: var(--font-promotional);
+    font-weight: 400;
+}
+
+/* Form typography */
+
+input,
+select,
+textarea {
+    font-family: var(--font-body);
+}
+
+/* Official action colors */
+
+.button:not(.secondary) {
+    background-color: var(--rox-red);
+    color: var(--rox-white);
+}
+
+.button.secondary {
+    color: var(--rox-cardboard);
+    border-color: var(--rox-cardboard);
+}
+/* BUILD 001G.2 — LEGAL INFORMATION */
+
+.legal-content {
+    max-width: 850px;
+    margin: auto;
+    padding: 35px;
+    text-align: left;
+    background: #1c1c1c;
+    border: 1px solid #65533d;
+}
+
+.legal-content h2 {
+    color: #c6a478;
+    margin-top: 30px;
+}
+
+.legal-content p {
+    line-height: 1.8;
+    color: #f5f3ef;
+}
+
+.legal-link {
+    display: block;
+    margin-top: 15px;
+    font-size: 12px;
+    color: #c6a478;
+}
+
+@media (max-width: 600px) {
+    .legal-content {
+        padding: 20px;
+    }
+}
+/* BUILD 001G.3 — ARTWORK CONSISTENCY */
+
+img[src$="logo.webp"],
+img[src$="pebbles.png"] {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.album-art {
+    aspect-ratio: 1 / 1;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
